@@ -1,124 +1,54 @@
+# FarMore Market
 
-🌾 FarMore Market
+A web application that connects farmers directly 
+with buyers. No middlemen involved.
 
-FarMore Market is a full-stack web application designed to help farmers directly list and sell their crops while enabling buyers to explore fresh agricultural produce.
-The platform focuses on simplicity, scalability, and real-world use cases in the agriculture domain.
+## About
+I built this project to help farmers get better 
+price for their crops and buyers get fresh produce 
+directly from farmers.
 
-🚀 Features
+## Tech Stack
+- Frontend: React.js, Bootstrap
+- Backend: Java, Spring Boot
+- Database: MySQL
+- Tools: Maven, Postman
 
-👨‍🌾 Farmer registration and login
+## How to Run
 
-🌱 Add, update, and delete crop listings
+### Backend
+- Install Java 17+, Maven, MySQL
+- Create database: CREATE DATABASE farmore;
+- Update application.properties with your MySQL password
+- Run: mvn spring-boot:run
 
-📊 Farmer dashboard with multiple crop entries
+### Frontend
+- Install Node.js
+- cd Frontend
+- npm install
+- npm start
 
-🌍 Multilingual support for better accessibility
+## 🧪 API Testing
+- All APIs tested using Postman
+- Supports CRUD operations for Users and Crops
 
-🔄 RESTful APIs for seamless frontend–backend communication
+## Features
 
-🧪 API testing using Postman
+### 👤 User Module
+- Farmer registration and login
+- Role based access
 
-🎨 Responsive UI using Bootstrap
+### 🌾 Crop Module
+- Add and manage crop listings
+- View all available crops
+- Update and delete crops
 
-🛠️ Tech Stack
-Frontend
+## Multilingual support
 
-React.js
+## 🎯 Future Plans
+- Add buyer module
+- Payment integration
+- Mobile app
 
-HTML5
-
-CSS3
-
-Bootstrap
-
-Axios (for API calls)
-
-Backend
-
-Java
-
-Spring Boot
-
-Spring MVC
-
-Spring Data JPA
-
-REST APIs
-
-Database
-
-MySQL
-
-Tools & Platforms
-
-Postman (API testing)
-
-Git & GitHub (version control)
-
-🧩 Modules
-
-👤 User Module
-
-User registration and authentication
-
-Role-based access (Farmer)
-
-🌾 Crop Module
-
-Add crop details (name, quantity, price, description)
-
-View all listed crops
-
-Update and delete crops
-
-⚙️ Setup & Installation
-Prerequisites
-
-Java 17+
-
-Node.js & npm
-
-MySQL
-
-Maven
-
-Backend Setup
-
-Clone the repository
-
-Configure MySQL database in application.properties
-
-Run the Spring Boot application
-
-mvn spring-boot:run
-
-Frontend Setup
-cd frontend
-npm install
-npm start
-
-📌 API Testing
-
-All backend APIs are tested using Postman
-
-Supports CRUD operations for Users and Crops
-
-🎯 Future Enhancements
-
-Buyer login and order placement
-
-Payment gateway integration
-
-Admin dashboard
-
-Advanced search and filtering
-
-Mobile application support
-
-👨‍💻 Author
-
-Rakesh
-
-Java Full Stack Developer (Fresher)
-
-Strong in Java, Spring Boot, React, SQL
+## 🖊️ Author
+Uma Jadapalli

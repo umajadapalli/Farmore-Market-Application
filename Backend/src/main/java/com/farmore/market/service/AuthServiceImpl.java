@@ -24,13 +24,12 @@ public class AuthServiceImpl implements AuthService {
     @Override
     public User registerUser(Map<String, Object> request) {
 
-        String role = request.get("role").toString();
-        String name = request.get("name").toString();
-        String email = request.get("email").toString();
-        String password = request.get("password").toString();
-        String village = request.get("village").toString();
-        String phone = request.get("phone").toString();
-
+        String role = request.get("role") != null ? request.get("role").toString() : "";
+        String name = request.get("name") != null ? request.get("name").toString() : "";
+        String email = request.get("email") != null ? request.get("email").toString() : "";
+        String password = request.get("password") != null ? request.get("password").toString() : "";
+        String village = request.get("village") != null ? request.get("village").toString() : "";
+        String phone = request.get("phone") != null ? request.get("phone").toString() : "";
         // 🔥 Check duplicate email
         if (userRepository.existsByEmail(email)) {
             throw new RuntimeException("Email already exists");
